@@ -1,0 +1,38 @@
+[
+  {
+    "category": "TECNOLOGIA",
+    "date": "12 JUN 2025",
+    "title": "O fluxo digital na prótese: mais precisão em cada etapa",
+    "summary": "Como a tecnologia e a comunicação entre clínica e laboratório podem apoiar uma reabilitação bem planejada.",
+    "image": "/images/evo-laboratorio.jpg",
+    "content": [
+      "O fluxo digital pode facilitar a troca de informações entre consultório e laboratório. Imagens, arquivos e orientações do caso ajudam a equipe a alinhar expectativas antes do início da produção.",
+      "Cada caso tem necessidades próprias. A definição do material e do planejamento deve ser feita pelo cirurgião-dentista responsável, em diálogo com o laboratório.",
+      "Na EVO, valorizamos uma comunicação próxima para esclarecer dúvidas e acompanhar cada etapa do trabalho protético."
+    ]
+  },
+  {
+    "category": "MATERIAIS",
+    "date": "28 MAI 2025",
+    "title": "Estética e função: conversando sobre materiais protéticos",
+    "summary": "Um olhar sobre os fatores que ajudam a escolher uma solução adequada para cada caso clínico.",
+    "image": "/images/evo-bancada.jpg",
+    "content": [
+      "A escolha do material protético considera diferentes fatores, como a indicação clínica, a região a ser reabilitada e o resultado esperado pelo profissional e pelo paciente.",
+      "Uma boa conversa entre consultório e laboratório ajuda a avaliar as opções disponíveis e a alinhar detalhes de forma, cor e acabamento.",
+      "A indicação final é sempre individual e cabe ao cirurgião-dentista responsável pelo tratamento."
+    ]
+  },
+  {
+    "category": "PARCERIA",
+    "date": "09 MAI 2025",
+    "title": "Clínica e laboratório: uma parceria que faz sorrir",
+    "summary": "O cuidado com cada detalhe começa na troca entre o consultório e o laboratório.",
+    "image": "/images/evo-proteses.jpeg",
+    "content": [
+      "Um bom trabalho protético começa com informações claras. Fotografias, registros e orientações clínicas ajudam o laboratório a entender os objetivos de cada caso.",
+      "Manter um canal de comunicação aberto também facilita o acompanhamento de prazos, ajustes e dúvidas ao longo do processo.",
+      "A EVO acredita em uma parceria próxima, construída com atenção a cada detalhe e respeito à rotina do consultório."
+    ]
+  }
+]
