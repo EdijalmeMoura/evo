@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /_inc/
+
+# Quando o site estiver no domínio oficial, descomente e troque pelo endereço real:
+# Sitemap: https://seudominio.com.br/sitemap.xml
